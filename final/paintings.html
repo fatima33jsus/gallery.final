@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Botticelli Gallery | Paintings</title>
+    <meta
+      name="description"
+      content="Explore famous Botticelli paintings in a simple online gallery."
+    />
+    <link rel="icon" href="images/favicon-32x32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="images/favicon-16x16.png" sizes="16x16" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">BG</span>
+          <span class="brand-text">
+            <span class="brand-title">Botticelli Gallery</span>
+            <span class="brand-subtitle">Florentine Renaissance</span>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a class="active" href="paintings.html">Paintings</a>
+          <a href="timeline.html">Timeline</a>
+          <a href="contact.html">Contact</a>
+          <a href="#" class="modal-open">Sign In</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-banner">
+        <div class="container">
+          <p class="eyebrow">Gallery View</p>
+          <h1>Most famous paintings</h1>
+          <p>
+            A broader selection of Botticelli’s works, including mythological paintings, portraits, and drawings linked
+            to Dante. Move over an image to see the title and date.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="mythological">Mythological</button>
+            <button class="filter-btn" data-filter="religious">Religious</button>
+            <button class="filter-btn" data-filter="portrait">Portraits &amp; Drawings</button>
+          </div>
+          <div class="gallery-grid">
+            <article class="gallery-card" data-category="mythological">
+              <img src="images/birth-of-venus.jpg" alt="The Birth of Venus by Botticelli" width="1280" height="804" />
+              <div class="gallery-copy">
+                <h2>The Birth of Venus</h2>
+                <span>c. 1484-1486</span>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="mythological">
+              <img
+                src="images/primavera.jpg"
+                alt="Primavera by Botticelli"
+                width="1280"
+                height="841"
+              />
+              <div class="gallery-copy">
+                <h2>Primavera</h2>
+                <span>Late 1470s or early 1480s</span>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="mythological">
+              <img
+                src="images/venus-and-mars.jpg"
+                alt="Venus and Mars by Botticelli"
+                width="1280"
+                height="512"
+              />
+              <div class="gallery-copy">
+                <h2>Venus and Mars</h2>
+                <span>c. 1483</span>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="mythological">
+              <img
+                src="images/pallas-and-the-centaur.jpg"
+                alt="Pallas and the Centaur by Botticelli"
+                width="960"
+                height="1355"
+              />
+              <div class="gallery-copy">
+                <h2>Pallas and the Centaur</h2>
+                <span>c. 1482</span>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="mythological">
+              <img
+                src="images/calumny-of-apelles.jpg"
+                alt="Calumny of Apelles by Botticelli"
+                width="1280"
+                height="857"
+              />
+              <div class="gallery-copy">
+                <h2>Calumny of Apelles</h2>
+                <span>c. 1494-1495</span>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="religious">
+              <img
+                src="images/adoration-of-the-magi.jpg"
+                alt="Adoration of the Magi by Botticelli"
+                width="1280"
+                height="1043"
+              />
+              <div class="gallery-copy">
+                <h2>Adoration of the Magi</h2>
+                <span>1475</span>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="religious">
+              <img
+                src="images/madonna-of-the-magnificat.jpg"
+                alt="Madonna of the Magnificat by Botticelli"
+                width="1280"
+                height="1272"
+              />
+              <div class="gallery-copy">
+                <h2>Madonna of the Magnificat</h2>
+                <span>c. 1481</span>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="religious">
+              <img
+                src="images/mystic-nativity.jpg"
+                alt="Mystic Nativity by Botticelli"
+                width="960"
+                height="1390"
+              />
+              <div class="gallery-copy">
+                <h2>Mystic Nativity</h2>
+                <span>1500-1501</span>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="portrait">
+              <img
+                src="images/portrait-with-medal.jpg"
+                alt="Portrait of a Man with a Medal of Cosimo the Elder by Botticelli"
+                width="960"
+                height="1294"
+              />
+              <div class="gallery-copy">
+                <h2>Portrait with a Medal</h2>
+                <span>c. 1474-1475</span>
+              </div>
+            </article>
+            <article class="gallery-card" data-category="portrait">
+              <img
+                src="images/map-of-hell.jpg"
+                alt="Map of Hell by Botticelli"
+                width="1280"
+                height="894"
+              />
+              <div class="gallery-copy">
+                <h2>Map of Hell</h2>
+                <span>c. 1480s-1490s</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <div>
+          <h2>Botticelli Gallery</h2>
+          <p>A small online gallery dedicated to Sandro Botticelli and the art of Renaissance Florence.</p>
+        </div>
+        <div>
+          <p>Email: info@botticelligallery.com</p>
+        </div>
+        <div class="social-links">
+          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://www.pinterest.com/" target="_blank" rel="noreferrer">Pinterest</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noreferrer">YouTube</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Botticelli Gallery. All rights reserved.</p>
+    </footer>
+
+    <div id="loginModal" class="modal-overlay">
+      <div class="modal-box">
+        <button class="modal-close">&times;</button>
+        <div class="modal-tabs">
+          <button class="modal-tab active" data-tab="signin">Sign In</button>
+          <button class="modal-tab" data-tab="register">Register</button>
+        </div>
+        <form id="signinForm" class="modal-form">
+          <div>
+            <label for="signin-email">Email</label>
+            <input id="signin-email" name="email" type="email" placeholder="Enter your email" />
+          </div>
+          <div>
+            <label for="signin-password">Password</label>
+            <input id="signin-password" name="password" type="password" placeholder="Enter your password" />
+          </div>
+          <button class="btn-main" type="submit">Sign In</button>
+        </form>
+        <form id="registerForm" class="modal-form" style="display:none;">
+          <div>
+            <label for="reg-name">Full Name</label>
+            <input id="reg-name" name="name" type="text" placeholder="Enter your name" />
+            <span class="field-feedback"></span>
+          </div>
+          <div>
+            <label for="reg-email">Email</label>
+            <input id="reg-email" name="email" type="email" placeholder="Enter your email" />
+            <span class="field-feedback"></span>
+          </div>
+          <div>
+            <label for="reg-password">Password</label>
+            <input id="reg-password" name="password" type="password" placeholder="Create a password" />
+            <span class="field-feedback"></span>
+          </div>
+          <div>
+            <label for="reg-confirm">Confirm Password</label>
+            <input id="reg-confirm" name="confirm" type="password" placeholder="Confirm your password" />
+            <span class="field-feedback"></span>
+          </div>
+          <button class="btn-main" type="submit">Register</button>
+        </form>
+      </div>
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/script.js"></script>
+    <a class="back-to-top" href="#main-content" aria-label="Back to top">↑</a>
+  </body>
+</html>

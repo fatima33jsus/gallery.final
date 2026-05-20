@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Botticelli Gallery | Timeline</title>
+    <meta
+      name="description"
+      content="A Botticelli timeline with major dates, works, and locations."
+    />
+    <link rel="icon" href="images/favicon-32x32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="images/favicon-16x16.png" sizes="16x16" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">BG</span>
+          <span class="brand-text">
+            <span class="brand-title">Botticelli Gallery</span>
+            <span class="brand-subtitle">Florentine Renaissance</span>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="paintings.html">Paintings</a>
+          <a class="active" href="timeline.html">Timeline</a>
+          <a href="contact.html">Contact</a>
+          <a href="#" class="modal-open">Sign In</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-banner">
+        <div class="container">
+          <p class="eyebrow">Timeline</p>
+          <h1>Botticelli in Florence</h1>
+          <p>
+            A simple timeline of Botticelli’s life in Florence, followed by a table of well-known works and what they
+            show.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="timeline-list">
+            <div class="timeline-item">
+              <h2>1445</h2>
+              <p>Botticelli is born in Florence, where he would spend most of his life and make his name as a painter.</p>
+            </div>
+            <div class="timeline-item">
+              <h2>1470s</h2>
+              <p>He begins to attract attention in Florence through religious paintings, portraits, and commissions for important families.</p>
+            </div>
+            <div class="timeline-item">
+              <h2>1480s</h2>
+              <p>He paints some of his most famous works, including <em>Primavera</em>, <em>Venus and Mars</em>, and <em>The Birth of Venus</em>.</p>
+            </div>
+            <div class="timeline-item">
+              <h2>1490s-1500</h2>
+              <p>His later paintings become more serious and devotional, leading to works such as <em>Mystic Nativity</em>.</p>
+            </div>
+            <div class="timeline-item">
+              <h2>1510</h2>
+              <p>He dies in Florence, but paintings such as <em>The Birth of Venus</em> and <em>Primavera</em> remain central to the story of Renaissance art.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-dark">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Collection</p>
+            <h2>Manage the collection</h2>
+          </div>
+
+          <div class="crud-toolbar">
+            <input type="text" id="crudSearch" class="crud-search" placeholder="Search works..." />
+            <button id="crudAddBtn" class="btn-main" type="button">+ Add Work</button>
+          </div>
+
+          <div class="table-wrap">
+            <table class="art-table" id="crudTable">
+              <thead>
+                <tr>
+                  <th class="sortable" data-key="work">Work <span class="sort-arrow"></span></th>
+                  <th class="sortable" data-key="date">Date <span class="sort-arrow"></span></th>
+                  <th class="sortable" data-key="type">Type <span class="sort-arrow"></span></th>
+                  <th class="sortable" data-key="subject">Main Subject <span class="sort-arrow"></span></th>
+                  <th class="sortable" data-key="significance">Why It Matters <span class="sort-arrow"></span></th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="crudBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <div id="crudModal" class="modal-overlay">
+        <div class="modal-box">
+          <button class="modal-close" id="crudModalClose">&times;</button>
+          <h2 id="crudModalTitle" class="modal-heading">Add Work</h2>
+          <form id="crudForm" class="modal-form">
+            <input type="hidden" id="crudEditId" value="" />
+            <div>
+              <label for="crudWork">Work</label>
+              <input id="crudWork" name="work" type="text" placeholder="e.g. The Birth of Venus" />
+              <span class="field-feedback"></span>
+            </div>
+            <div>
+              <label for="crudDate">Date</label>
+              <input id="crudDate" name="date" type="text" placeholder="e.g. c. 1485" />
+              <span class="field-feedback"></span>
+            </div>
+            <div>
+              <label for="crudType">Type</label>
+              <select id="crudType" name="type">
+                <option value="">Choose type</option>
+                <option value="Mythological painting">Mythological painting</option>
+                <option value="Religious painting">Religious painting</option>
+                <option value="Allegorical painting">Allegorical painting</option>
+                <option value="Portrait">Portrait</option>
+                <option value="Drawing / illustration">Drawing / illustration</option>
+              </select>
+              <span class="field-feedback"></span>
+            </div>
+            <div>
+              <label for="crudSubject">Main Subject</label>
+              <input id="crudSubject" name="subject" type="text" placeholder="e.g. Venus arriving at shore" />
+              <span class="field-feedback"></span>
+            </div>
+            <div>
+              <label for="crudSignificance">Why It Matters</label>
+              <input id="crudSignificance" name="significance" type="text" placeholder="e.g. Defines Renaissance beauty" />
+              <span class="field-feedback"></span>
+            </div>
+            <button class="btn-main" type="submit" id="crudSubmitBtn">Add Work</button>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <div>
+          <h2>Botticelli Gallery</h2>
+          <p>A small online gallery dedicated to Sandro Botticelli and the art of Renaissance Florence.</p>
+        </div>
+        <div>
+          <p>Email: info@botticelligallery.com</p>
+        </div>
+        <div class="social-links">
+          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://www.pinterest.com/" target="_blank" rel="noreferrer">Pinterest</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noreferrer">YouTube</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Botticelli Gallery. All rights reserved.</p>
+    </footer>
+
+    <div id="loginModal" class="modal-overlay">
+      <div class="modal-box">
+        <button class="modal-close">&times;</button>
+        <div class="modal-tabs">
+          <button class="modal-tab active" data-tab="signin">Sign In</button>
+          <button class="modal-tab" data-tab="register">Register</button>
+        </div>
+        <form id="signinForm" class="modal-form">
+          <div>
+            <label for="signin-email">Email</label>
+            <input id="signin-email" name="email" type="email" placeholder="Enter your email" />
+          </div>
+          <div>
+            <label for="signin-password">Password</label>
+            <input id="signin-password" name="password" type="password" placeholder="Enter your password" />
+          </div>
+          <button class="btn-main" type="submit">Sign In</button>
+        </form>
+        <form id="registerForm" class="modal-form" style="display:none;">
+          <div>
+            <label for="reg-name">Full Name</label>
+            <input id="reg-name" name="name" type="text" placeholder="Enter your name" />
+            <span class="field-feedback"></span>
+          </div>
+          <div>
+            <label for="reg-email">Email</label>
+            <input id="reg-email" name="email" type="email" placeholder="Enter your email" />
+            <span class="field-feedback"></span>
+          </div>
+          <div>
+            <label for="reg-password">Password</label>
+            <input id="reg-password" name="password" type="password" placeholder="Create a password" />
+            <span class="field-feedback"></span>
+          </div>
+          <div>
+            <label for="reg-confirm">Confirm Password</label>
+            <input id="reg-confirm" name="confirm" type="password" placeholder="Confirm your password" />
+            <span class="field-feedback"></span>
+          </div>
+          <button class="btn-main" type="submit">Register</button>
+        </form>
+      </div>
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/script.js"></script>
+    <a class="back-to-top" href="#main-content" aria-label="Back to top">↑</a>
+  </body>
+</html>
